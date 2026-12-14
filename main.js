@@ -15,7 +15,7 @@ const $ = id => document.getElementById(id);
 const qs = new URLSearchParams(location.search);
 const MANUAL = qs.has('manual'), DEBUG = MANUAL || qs.has('debug');
 const MOBILE = /Android|iPhone|iPad|Mobile/i.test(navigator.userAgent) || (matchMedia('(pointer:coarse)').matches && Math.min(screen.width, screen.height) < 900);
-const music = createMusic(['./audio/music.mp3', './audio/music.m4a', './audio/music.ogg', './audio/music.wav'], 0.7);
+const music = createMusic(['./audio/122.mp3', './audio/music.m4a', './audio/music.ogg', './audio/music.wav'], 0.7);
 const GATE = !MANUAL && !qs.has('nogate');                         // "Tap to begin" (needed so the browser allows sound)
 const INTRO = qs.has('intro') ? +qs.get('intro') : 6.5;          // seconds of pure universe before the characters appear
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), sm = x => (x = clamp(x), x * x * (3 - 2 * x));
