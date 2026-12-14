@@ -1,0 +1,3 @@
+Put your song in this folder and name it exactly:  music.mp3
+(Keep it under ~5 MB; GitHub's web upload limit is 25 MB per file. Use a song you have the rights to.)
+If this file is missing, the film simply plays without sound.
